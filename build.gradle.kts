@@ -1,5 +1,5 @@
 plugins {
-    id("net.fabricmc.fabric-loom") version "1.17-SNAPSHOT"
+    id("net.fabricmc.fabric-loom") version "1.19-SNAPSHOT"
 }
 
 repositories {
@@ -15,8 +15,8 @@ loom {
 }
 
 dependencies {
-    "minecraft"("com.mojang:minecraft:26.3")
-    "implementation"("net.fabricmc:fabric-loader:0.19.5")
+    "minecraft"("com.mojang:minecraft:26.4")
+    "implementation"("net.fabricmc:fabric-loader:0.20.1")
 
     "implementation"("com.squareup:javapoet:1.13.0")
 
